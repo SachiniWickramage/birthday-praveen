@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <meta name="theme-color" content="#ff6f91" />
+
+  <title>Happy Birthday Praveen ❤️</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Floating hearts appear here -->
+  <div id="floating-hearts"></div>
+
+  <!-- Music button -->
+  <button
+    id="music-toggle"
+    class="music-toggle"
+    type="button"
+    aria-label="Turn music on or off"
+  >
+    🔇
+  </button>
+
+  <!-- Add your own music.mp3 file later -->
+  <audio id="background-music" loop>
+    <source src="music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <main class="app">
+
+    <!-- Welcome screen -->
+    <section
+      class="screen active"
+      id="welcome-screen"
+    >
+      <div class="card hero-card">
+
+        <p class="small-title">
+          A little surprise made with love
+        </p>
+
+        <h1>
+          Happy Birthday, Praveen ❤️
+        </h1>
+
+        <p class="subtitle">
+          Today is all about you, my love.
+        </p>
+
+        <div class="gift-icon">
+          🎁
+        </div>
+
+        <h2>
+          Do you want to see your surprise?
+        </h2>
+
+        <div class="button-group">
+
+          <button
+            class="btn primary-btn"
+            id="yes-btn"
+            type="button"
+          >
+            Yes ❤️
+          </button>
+
+          <button
+            class="btn secondary-btn"
+            id="no-btn"
+            type="button"
+          >
+            No 🙈
+          </button>
+
+        </div>
+
+        <p
+          class="cute-message"
+          id="no-message"
+        ></p>
+
+      </div>
+    </section>
+
+    <!-- Yay screen -->
+    <section
+      class="screen"
+      id="yay-screen"
+    >
+      <div class="card">
+
+        <span class="large-emoji">
+          🥹❤️
+        </span>
+
+        <h2>
+          Yayyyyy!
+        </h2>
+
+        <p>
+          I knew you would say yes.
+        </p>
+
+        <p>
+          But wait... this is only the beginning.
+        </p>
+
+        <button
+          class="btn primary-btn next-btn"
+          data-next="quiz-screen"
+          type="button"
+        >
+          Continue ✨
+        </button>
+
+      </div>
+    </section>
+
+    <!-- Quiz screen -->
+    <section
+      class="screen"
+      id="quiz-screen"
+    >
+      <div class="card">
+
+        <span class="large-emoji">
+          😏
+        </span>
+
+        <h2>
+          A very important question...
+        </h2>
+
+        <p class="question">
+          Who is the most handsome man in the world?
+        </p>
+
+        <div class="quiz-options">
+
+          <button
+            class="btn secondary-btn wrong-answer"
+            type="button"
+          >
+            Someone else
+          </button>
+
+          <button
+            class="btn primary-btn"
+            id="correct-answer"
+            type="button"
+          >
+            Praveen 😍
+          </button>
+
+        </div>
+
+        <p
+          class="cute-message"
+          id="quiz-message"
+        ></p>
+
+        <button
+          class="btn primary-btn hidden"
+          id="quiz-next"
+          data-next="memories-screen"
+          type="button"
+        >
+          Next Surprise 📸
+        </button>
+
+      </div>
+    </section>
+
+    <!-- Memories screen -->
+    <section
+      class="screen"
+      id="memories-screen"
+    >
+      <div class="wide-card">
+
+        <p class="small-title">
+          Our Beautiful Memories
+        </p>
+
+        <h2>
+          Every picture tells our story ❤️
+        </h2>
+
+        <div class="slideshow">
+
+          <button
+            class="slide-arrow"
+            id="previous-slide"
+            type="button"
+            aria-label="Previous photo"
+          >
+            ❮
+          </button>
+
+          <div class="slide-frame">
+
+            <img
+              id="slideshow-image"
+              src="https://picsum.photos/seed/love1/900/1100"
+              alt="Dummy couple memory photo"
+            />
+
+            <div
+              class="slide-caption"
+              id="slide-caption"
+            >
+              One of my favourite memories
+            </div>
+
+          </div>
+
+          <button
+            class="slide-arrow"
+            id="next-slide"
+            type="button"
+            aria-label="Next photo"
+          >
+            ❯
+          </button>
+
+        </div>
+
+        <div class="gallery">
+
+  <div class="flip-card">
+    <div class="flip-card-inner">
+
+      <div class="flip-card-front">
+        <img src="photo1.JPG" alt="Our memory 1" />
+      </div>
+
+      <div class="flip-card-back">
+        <p>
+          Loyal because I would never want you to think you're an option or in a competition with another person, it's only you and it will always be just you. ❤️
+        </p>
+        <span>Tap again to see the photo</span>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-card-inner">
+
+      <div class="flip-card-front">
+        <img src="photo2.JPG" alt="Our memory 2" />
+      </div>
+
+      <div class="flip-card-back">
+        <p>
+          I will stand by you even when your pockets are empty, grow with you, and be faithful. If you fell off today I'm still your woman tomorrow. 🥹💕
+        </p>
+        <span>Tap again to see the photo</span>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-card-inner">
+
+      <div class="flip-card-front">
+        <img src="photo3.JPG" alt="Our memory 3" />
+      </div>
+
+      <div class="flip-card-back">
+        <p>
+         I'm not a girl who believes in fairy tales. I believe in standing beside you through your darkest days and chasing your dreams with you. But if you ever choose to let go of mine, don't expect to find me again. Because some hearts only give that kind of love once 💖
+        </p>
+        <span>Tap again to see the photo</span>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-card-inner">
+
+      <div class="flip-card-front">
+        <img src="photo4.JPG" alt="Our memory 4" />
+      </div>
+
+      <div class="flip-card-back">
+        <p>
+           The day we finally said "I love you," and went on our first date together. A moment I'll always hold close to my heart, because it was the beginning of our forever.😍
+        </p>
+        <span>Tap again to see the photo</span>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-card-inner">
+
+      <div class="flip-card-front">
+        <img src="photo5.JPG" alt="Our memory 5" />
+      </div>
+
+      <div class="flip-card-back">
+        <p>
+          I don't play with feelings. If I give you my time, my attention, and my affection, it's because you truly matter to me.❤️
+        </p>
+        <span>Tap again to see the photo</span>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-card-inner">
+
+      <div class="flip-card-front">
+        <img src="photo6.JPG" alt="Our memory 6" />
+      </div>
+
+      <div class="flip-card-back">
+        <p>
+          I know sometimes I irritate you, sometimes I hurt you, sometimes I overreact also. But that's all because I love you so much and I feel comfortable with you. 💕
+        </p>
+        <span>Tap again to see the photo</span>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+        <button
+          class="btn primary-btn next-btn"
+          data-next="letter-screen"
+          type="button"
+        >
+          Read My Letter 💌
+        </button>
+
+      </div>
+    </section>
+
+    <!-- Love letter screen -->
+    <section
+      class="screen"
+      id="letter-screen"
+    >
+      <div class="wide-card letter-card">
+
+        <p class="small-title">
+          A Letter From My Heart
+        </p>
+
+        <h2>
+          To Praveen ❤️
+        </h2>
+
+        <div class="typewriter-box">
+
+          <span id="typewriter-text"></span>
+
+          <span class="cursor">
+            |
+          </span>
+
+        </div>
+
+        <button
+          class="btn primary-btn hidden"
+          id="letter-next"
+          data-next="cake-screen"
+          type="button"
+        >
+          One More Surprise 🎂
+        </button>
+
+      </div>
+    </section>
+
+    <!-- Birthday cake screen -->
+    <section
+      class="screen"
+      id="cake-screen"
+    >
+      <div class="card">
+
+        <p class="small-title">
+          Make a Wish
+        </p>
+
+        <h2>
+          Tap the cake to blow out the candles
+        </h2>
+
+        <button
+          class="cake-button"
+          id="cake-button"
+          type="button"
+          aria-label="Birthday cake"
+        >
+
+          <span
+            class="flames"
+            id="flames"
+          >
+            🔥 🔥 🔥
+          </span>
+
+          <span class="cake">
+            🎂
+          </span>
+
+        </button>
+
+        <p
+          class="cute-message"
+          id="wish-message"
+        ></p>
+
+        <button
+          class="btn primary-btn hidden"
+          id="final-next"
+          data-next="final-screen"
+          type="button"
+        >
+          Final Surprise ❤️
+        </button>
+
+      </div>
+    </section>
+
+    <!-- Final birthday screen -->
+    <section
+      class="screen"
+      id="final-screen"
+    >
+      <div class="wide-card final-card">
+
+        <img
+          class="final-photo"
+          src="final-photo.JPG"
+          alt="our final couple photo"
+        />
+
+        <div class="final-overlay">
+
+          <p class="small-title">
+            My Forever Favourite Person
+          </p>
+
+          <h1>
+            Happy Birthday, Praveen ❤️
+          </h1>
+
+          <p>
+            Thank you for making me smile even my hardest days. In a world full of temporary faces and broken promises, you are my only constant comfort. Having you by my side makes the whole world feel a little lighter. I am so lucky to have you in my life. ❤️
+
+          </p>
+
+          <p>
+            I hope this new year of your life
+            brings you endless happiness,
+            good health, success, peace,
+            and everything your heart desires.
+          </p>
+
+          <p>
+            I love you more than words can ever explain.
+          </p>
+
+          <h3>
+            Forever yours, Sachi ❤️
+          </h3>
+
+          <button
+            class="btn primary-btn"
+            id="replay-btn"
+            type="button"
+          >
+            Replay Surprise 🔄
+          </button>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Full-screen image preview -->
+ 
+  <!-- Confetti library -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"
+  ></script>
+
+  <!-- JavaScript file -->
+  <script src="script.js"></script>
+
+<audio id="background-music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
